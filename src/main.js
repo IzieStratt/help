@@ -128,8 +128,9 @@ import runningevents from './events.json';
     // Programs without a logo show a letter instead.
     const events = runningevents.map((e) => ({
         name: e.name,
-        link: e.helpLink || e.link,
-        channel: e.helpChannel || e.channel,
+        website: e.url,
+        helplink: e.helpLink || e.link,
+        helpchannel: e.helpChannel || e.channel,
         image: e.logo,
     }));
 
@@ -139,11 +140,13 @@ import runningevents from './events.json';
             : `<span class="eventfallback" aria-hidden="true">${event.name.slice(0, 1)}</span>`;
 
         return `
-            <a href="${event.link}" class="eventcard card interactive">
-                <span class="eventicon" aria-hidden="true">${iconmarkup}</span>
-                <h3>${event.name}</h3>
-                <div class="eventchannel pill">${event.channel}</div>
-            </a>
+            <div class="eventcard card interactive">
+                <a class="eventmain" href="${event.website}">
+                    <span class="eventicon" aria-hidden="true">${iconmarkup}</span>
+                    <h3>${event.name}</h3>
+                </a>
+                <a class="eventchannel pill" href="${event.helplink}">${event.helpchannel}</a>
+            </div>
         `;
     }
 
