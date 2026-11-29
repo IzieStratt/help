@@ -314,8 +314,8 @@
         "name": "Re-Dream",
         "channel": "#re-dream",
         "link": "https://hackclub.slack.com/channels/re-dream",
-        "helpChannel": null,
-        "helpLink": null,
+        "helpChannel": "#re-dream-help",
+        "helpLink": "https://hackclub.slack.com/channels/re-dream-help",
         "logo": "events/re-dream.webp",
         "url": "https://re-dream.hackclub.com"
     },
