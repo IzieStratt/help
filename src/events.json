@@ -1,0 +1,303 @@
+[
+    {
+        "slug": "asic",
+        "name": "ASIC",
+        "channel": "#asic",
+        "link": "https://hackclub.slack.com/channels/asic",
+        "url": "https://asic.hackclub.com/"
+    },
+    {
+        "slug": "bakebuild",
+        "name": "BakeBuild",
+        "channel": "#bakebuild",
+        "link": "https://hackclub.slack.com/channels/bakebuild",
+        "url": "https://bakebuild.hackclub.com/"
+    },
+    {
+        "slug": "bashed",
+        "name": "Bashed",
+        "channel": "#bashed",
+        "link": "https://hackclub.slack.com/channels/bashed",
+        "url": "https://bashed.hackclub.com"
+    },
+    {
+        "slug": "boba-drops",
+        "name": "Boba Drops",
+        "channel": "#boba",
+        "link": "https://hackclub.slack.com/channels/boba",
+        "url": "https://boba.hackclub.com"
+    },
+    {
+        "slug": "club-shop",
+        "name": "Club Shop",
+        "channel": "#leaders",
+        "link": "https://hackclub.slack.com/channels/leaders",
+        "url": "https://clubs.hackclub.com/"
+    },
+    {
+        "slug": "contd",
+        "name": "contd",
+        "channel": "#contd",
+        "link": "https://hackclub.slack.com/channels/contd",
+        "url": "https://contd.hackclub.com"
+    },
+    {
+        "slug": "coral",
+        "name": "Coral",
+        "channel": "#coral",
+        "link": "https://hackclub.slack.com/channels/coral",
+        "url": "https://coral.hackclub.com?ref=programs"
+    },
+    {
+        "slug": "cq",
+        "name": "CQ",
+        "channel": "#cq",
+        "link": "https://hackclub.slack.com/channels/cq",
+        "url": "https://cq.hackclub.com"
+    },
+    {
+        "slug": "crossroads",
+        "name": "Crossroads",
+        "channel": "#crossroads",
+        "link": "https://hackclub.slack.com/channels/crossroads",
+        "url": "https://crossroads.hackclub.com"
+    },
+    {
+        "slug": "dayoneof",
+        "name": "Dayoneof",
+        "channel": "#dayoneof",
+        "link": "https://hackclub.slack.com/channels/dayoneof",
+        "url": "https://dayoneof.hackclub.com"
+    },
+    {
+        "slug": "embassy",
+        "name": "Embassy",
+        "channel": "#embassy",
+        "link": "https://hackclub.slack.com/channels/embassy",
+        "url": "https://embassy.hackclub.com"
+    },
+    {
+        "slug": "expedition",
+        "name": "Expedition",
+        "channel": "#expedition-ireland",
+        "link": "https://hackclub.slack.com/channels/expedition-ireland",
+        "url": "https://expedition.hackclub.com"
+    },
+    {
+        "slug": "fabricate",
+        "name": "Fabricate",
+        "channel": "#fabricate",
+        "link": "https://hackclub.slack.com/channels/fabricate",
+        "url": "https://fabricate.hackclub.com/?utm_source=programs_page"
+    },
+    {
+        "slug": "fallen",
+        "name": "Fallen",
+        "channel": "#fallen",
+        "link": "https://hackclub.slack.com/channels/fallen",
+        "url": "https://fallen.hackclub.com"
+    },
+    {
+        "slug": "fellows",
+        "name": "Fellows",
+        "channel": "#fellows-fund",
+        "link": "https://hackclub.slack.com/channels/fellows-fund",
+        "url": "https://fellows.hackclub.com"
+    },
+    {
+        "slug": "fjording-it",
+        "name": "Fjording it",
+        "channel": "#fjording",
+        "link": "https://hackclub.slack.com/channels/fjording",
+        "url": "https://fjording.hackclub.com"
+    },
+    {
+        "slug": "flavorless",
+        "name": "flavorless",
+        "channel": "#flavorless",
+        "link": "https://hackclub.slack.com/channels/flavorless",
+        "url": "https://flavorless.hackclub.com"
+    },
+    {
+        "slug": "folktale",
+        "name": "Folktale",
+        "channel": "#folktale",
+        "link": "https://hackclub.slack.com/channels/folktale",
+        "url": "https://folktale.hackclub.com"
+    },
+    {
+        "slug": "forge",
+        "name": "Forge",
+        "channel": "#forge",
+        "link": "https://hackclub.slack.com/channels/forge",
+        "url": "https://forge.hackclub.com"
+    },
+    {
+        "slug": "fusering",
+        "name": "FuseRing",
+        "channel": "#fusering",
+        "link": "https://hackclub.slack.com/channels/fusering",
+        "url": "https://fusering.hackclub.com"
+    },
+    {
+        "slug": "goship",
+        "name": "Goship",
+        "channel": "#go-ship",
+        "link": "https://hackclub.slack.com/channels/go-ship",
+        "url": "https://goship.hackclub.com/"
+    },
+    {
+        "slug": "grandma",
+        "name": "Grandma",
+        "channel": "#grandma",
+        "link": "https://hackclub.slack.com/channels/grandma",
+        "url": "https://grandma.hackclub.com"
+    },
+    {
+        "slug": "hackcraft-mod-edition",
+        "name": "Hackcraft Mod Edition",
+        "channel": "#mc-modding",
+        "link": "https://hackclub.slack.com/channels/mc-modding",
+        "url": "https://hackcraft.hackclub.com"
+    },
+    {
+        "slug": "hacklet",
+        "name": "Hacklet",
+        "channel": "#hacklet",
+        "link": "https://hackclub.slack.com/channels/hacklet",
+        "url": "https://hacklet.hackclub.com"
+    },
+    {
+        "slug": "hackrail",
+        "name": "Hackrail",
+        "channel": "#hackrail",
+        "link": "https://hackclub.slack.com/channels/hackrail",
+        "url": "https://rail.hackclub.com"
+    },
+    {
+        "slug": "haggle",
+        "name": "Haggle ",
+        "channel": "#haggle",
+        "link": "https://hackclub.slack.com/channels/haggle",
+        "url": "https://haggle.hackclub.com"
+    },
+    {
+        "slug": "half-life",
+        "name": "Half Life",
+        "channel": "#half-life",
+        "link": "https://hackclub.slack.com/channels/half-life",
+        "url": "https://halflife.hackclub.com"
+    },
+    {
+        "slug": "jame-gam",
+        "name": "jame gam",
+        "channel": "#jame-gam",
+        "link": "https://hackclub.slack.com/channels/jame-gam",
+        "url": "https://jamegam.hackclub.com"
+    },
+    {
+        "slug": "mipmap",
+        "name": "Mipmap",
+        "channel": "#mipmap",
+        "link": "https://hackclub.slack.com/channels/mipmap",
+        "url": "https://mipmap.hackclub.com"
+    },
+    {
+        "slug": "molten",
+        "name": "Molten",
+        "channel": "#molten",
+        "link": "https://hackclub.slack.com/channels/molten",
+        "url": "https://molten.hackclub.com"
+    },
+    {
+        "slug": "phantom",
+        "name": "Phantom",
+        "channel": "#phantom",
+        "link": "https://hackclub.slack.com/channels/phantom",
+        "url": "https://phantom.hackclub.com"
+    },
+    {
+        "slug": "re-dream",
+        "name": "Re-Dream",
+        "channel": "#re-dream",
+        "link": "https://hackclub.slack.com/channels/re-dream",
+        "url": "https://re-dream.hackclub.com"
+    },
+    {
+        "slug": "shredder",
+        "name": "Shredder",
+        "channel": "#shredder",
+        "link": "https://hackclub.slack.com/channels/shredder",
+        "url": "https://shredder.hackclub.com/"
+    },
+    {
+        "slug": "sprig",
+        "name": "Sprig",
+        "channel": "#sprig",
+        "link": "https://hackclub.slack.com/channels/sprig",
+        "url": "https://sprig.hackclub.com"
+    },
+    {
+        "slug": "storyboard-v3",
+        "name": "Storyboard V3",
+        "channel": "#storyboard",
+        "link": "https://hackclub.slack.com/channels/storyboard",
+        "url": "https://storyboard.hackclub.com"
+    },
+    {
+        "slug": "survive",
+        "name": "Survive",
+        "channel": "#survive",
+        "link": "https://hackclub.slack.com/channels/survive",
+        "url": "https://survive.hackclub.com"
+    },
+    {
+        "slug": "swirl",
+        "name": "Swirl",
+        "channel": "#swirl",
+        "link": "https://hackclub.slack.com/channels/swirl",
+        "url": "https://swirl.hackclub.com"
+    },
+    {
+        "slug": "taiyaki",
+        "name": "Taiyaki",
+        "channel": "#taiyaki",
+        "link": "https://hackclub.slack.com/channels/taiyaki",
+        "url": "https://taiyaki.hackclub.com"
+    },
+    {
+        "slug": "terra",
+        "name": "Terra",
+        "channel": "#terra",
+        "link": "https://hackclub.slack.com/channels/terra",
+        "url": "https://terra.hackclub.com"
+    },
+    {
+        "slug": "tickets",
+        "name": "Tickets",
+        "channel": "#tickets-ysws",
+        "link": "https://hackclub.slack.com/channels/tickets-ysws",
+        "url": "https://tickets.hackclub.com/"
+    },
+    {
+        "slug": "torque",
+        "name": "Torque",
+        "channel": "#torque",
+        "link": "https://hackclub.slack.com/channels/torque",
+        "url": "https://torque.hackclub.com"
+    },
+    {
+        "slug": "twisted",
+        "name": "Twisted",
+        "channel": "#twisted",
+        "link": "https://hackclub.slack.com/channels/twisted",
+        "url": "https://twisted.hackclub.com"
+    },
+    {
+        "slug": "vibes",
+        "name": "Vibes",
+        "channel": "#vibes",
+        "link": "https://hackclub.slack.com/channels/vibes",
+        "url": "https://vibes.hackclub.com"
+    }
+]

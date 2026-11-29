@@ -1,4 +1,5 @@
 import './style.css';
+import runningevents from './events.json';
 
 (function () {
     const navbar = document.querySelector('.nav');
@@ -122,30 +123,20 @@ import './style.css';
 
     if (!searchinput || !statustext || !eventsgrid) return;
 
-    const events = [
-        { name: 'Boba Drops', image: 'images/boba.png', channel: '#boba', link: 'https://hackclub.enterprise.slack.com/archives/C06UJR8QW0M' },
-        { name: 'Boot', image: 'images/boot.png', channel: '#boot', link: 'https://hackclub.enterprise.slack.com/archives/C09EWDU9ZQT' },
-        { name: 'Beest', image: 'images/beest.png', channel: '#beest-help', link: 'https://hackclub.enterprise.slack.com/archives/C0AQ4T1CWH2' },
-        { name: 'Campfire Flagship', image: 'images/campfire.png', channel: '#campfire-flagship-help', link: 'https://hackclub.enterprise.slack.com/archives/C0A6KLGRZQE' },
-        { name: 'Coeur', image: 'images/coeur.png', channel: '#coeur', link: 'https://hackclub.enterprise.slack.com/archives/C0A6MCHFFEU' },
-        { name: 'Construct', image: 'images/construct.png', channel: '#construct-help', link: 'https://hackclub.enterprise.slack.com/archives/C09QSTUV88Y' },
-        { name: 'Enclosure', image: 'images/enclosure.png', channel: '#enclosure-help', link: 'https://hackclub.enterprise.slack.com/archives/C0AQR65RE02' },
-        { name: 'Fallout', image: 'images/fallout.png', channel: '#fallout-help', link: 'https://hackclub.enterprise.slack.com/archives/C0ACJ290090' },
-        { name: 'Stardance', image: 'images/stardance.png', channel: '#stardance-help', link: 'https://hackclub.enterprise.slack.com/archives/C0AP0NMSP3P' },
-        { name: 'Hackcraft', image: 'images/hackcraft.png', channel: '#mc-modding', link: 'https://hackclub.enterprise.slack.com/archives/C07NQ5QAYNQ' },
-        { name: 'Hack Club: The Game', image: 'images/hctg.png', channel: '#hctg-help', link: 'https://hackclub.enterprise.slack.com/archives/C0A9XULS1SL' },
-        { name: 'Horizons', image: 'images/horizons.png', channel: '#horizons-help', link: 'https://hackclub.enterprise.slack.com/archives/C0AFLAUT58A' },
-        { name: 'Raspapi', image: 'images/rasapi.png', channel: '#raspapi', link: 'https://hackclub.enterprise.slack.com/archives/C07UZSKJQRX' },
-        { name: 'Remixed', image: 'images/remixed.png', channel: '#remixed-help', link: 'https://hackclub.enterprise.slack.com/archives/C0AK7L0B9A6' },
-        { name: 'Resolution', channel: '#resolution-help', link: 'https://hackclub.enterprise.slack.com/archives/C0A80KVN6MA' },
-        { name: 'Shipyard', image: 'images/shipyard.svg', channel: '#shipyard', link: 'https://hackclub.enterprise.slack.com/archives/C0A7AJRN97X' },
-        { name: 'Sprig', image: 'images/sprig.png', channel: '#sprig', link: 'https://hackclub.enterprise.slack.com/archives/C02UN35M7LG' },       
-        { name: 'Stasis', image: 'images/stasis.png', channel: '#stasis-support', link: 'https://hackclub.enterprise.slack.com/archives/C09JP51FHNE' },
-        { name: 'Trailit', image: 'images/trailit.png', channel: '#trailit-ysws', link: 'https://hackclub.enterprise.slack.com/archives/C0AGG8J6PLL' },
-        { name: 'Hacklet', image: 'images/hacklet.png', channel: '#hacklet', link: 'https://hackclub.slack.com/archives/C08PJMATU8Y' },
-        { name: 'Fix Hackclub', image:'images/pull-quest.png',channel:'#pull-quest',link:'https://hackclub.slack.com/archives/C0ALHGAASLV'},
-        { name:'Lapse', image:'images/lapse-.png',channel:'#lapse-help',link:'https://hackclub.slack.com/archives/C09NVLWU61E'}
-    ];
+    // Only programs that are currently running (see scripts/sync-events.mjs).
+    // Local artwork is keyed by slug; programs without an entry show a letter instead.
+    const eventimages = {
+        'boba-drops': 'images/boba.png',
+        'hackcraft-mod-edition': 'images/hackcraft.png',
+        'hacklet': 'images/hacklet.png',
+        'sprig': 'images/sprig.png',
+    };
+    const events = runningevents.map((e) => ({
+        name: e.name,
+        link: e.link,
+        channel: e.channel,
+        image: eventimages[e.slug],
+    }));
 
     function rendereventcard(event) {
         const iconmarkup = event.image
