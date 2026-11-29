@@ -124,18 +124,13 @@ import runningevents from './events.json';
     if (!searchinput || !statustext || !eventsgrid) return;
 
     // Only programs that are currently running (see scripts/sync-events.mjs).
-    // Local artwork is keyed by slug; programs without an entry show a letter instead.
-    const eventimages = {
-        'boba-drops': 'images/boba.png',
-        'hackcraft-mod-edition': 'images/hackcraft.png',
-        'hacklet': 'images/hacklet.png',
-        'sprig': 'images/sprig.png',
-    };
+    // Logos are downloaded to public/events/ and help channels are mapped by the sync script.
+    // Programs without a logo show a letter instead.
     const events = runningevents.map((e) => ({
         name: e.name,
-        link: e.link,
-        channel: e.channel,
-        image: eventimages[e.slug],
+        link: e.helpLink || e.link,
+        channel: e.helpChannel || e.channel,
+        image: e.logo,
     }));
 
     function rendereventcard(event) {
