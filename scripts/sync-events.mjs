@@ -5,6 +5,12 @@
 // are signed and expire. Help channels come from scripts/help-channels.json.
 
 import { mkdir, writeFile, readFile } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+import { fileURLToPath } from 'node:url';
+
+const run = promisify(execFile);
+const MAX_LOGO_PX = '256x256>';
 
 const API_URL = 'https://hackclub.com/api/v1/events';
 const OUT_PATH = new URL('../src/events.json', import.meta.url);
@@ -40,7 +46,10 @@ async function downloadLogo(slug, logoUrl) {
         const ext = EXT_BY_TYPE[type] ?? 'png';
         const bytes = Buffer.from(await logoRes.arrayBuffer());
         const filename = `${slug}.${ext}`;
-        await writeFile(new URL(filename, LOGO_DIR), bytes);
+        const logoPath = fileURLToPath(new URL(filename, LOGO_DIR));
+        await writeFile(logoPath, bytes);
+        // Shrink to fit in 256px so phones don't download multi-megapixel art.
+        await run('convert', [logoPath, '-resize', MAX_LOGO_PX, '-strip', '-quality', '82', logoPath]);
         return `events/${filename}`;
     } catch (err) {
         console.warn(`Warning: logo download failed for ${slug}: ${err.message}`);
